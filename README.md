@@ -28,8 +28,6 @@
 Ao abrir, a Roda verifica se existe uma versão nova aqui e mostra o aviso na tela inicial.
 Clique em **Atualizar**: ela baixa, instala e abre de novo. Seu nome, seus grupos e suas conversas continuam no computador.
 
-Quem tem uma versão anterior à **0.2.0** precisa baixar e instalar uma vez por aqui. Depois disso, as próximas chegam pelo app.
-
 ## 🗑️ Desinstalar
 
 Configurações do Windows › Aplicativos › **Roda** › Desinstalar.
